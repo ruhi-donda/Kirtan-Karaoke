@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kirtan Karaoke</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <header class="header-bar">
+    <span class="logo">🎶 Kirtan Karaoke</span>
+    <nav>
+      <button class="nav-btn" title="About">ℹ️</button>
+    </nav>
+  </header>
+
+  <div class="sidebar">
+    <h2>🎙️ Recordings</h2>
+    <div id="recordings-list"></div>
+  </div>
+
+  <div class="main">
+    <h1>Kirtan Karaoke 🎶</h1>
+    <label for="song-selector" class="selector-label">Choose a Kirtan:</label>
+    <select id="song-selector">
+      <option value="Aawya">Āvyā Swāmī Āvyā Re</option>
+    </select>
+
+    <div class="player">
+      <audio id="kirtan" controls></audio>
+      <div class="controls">
+        <button id="record-btn" title="Start Recording">⏺️ Start Recording</button>
+        <button id="stop-btn" title="Stop Recording">⏹️ Stop</button>
+        <span id="recording-indicator" class="recording-indicator" style="display:none;">● Recording...</span>
+      </div>
+      <div id="lyrics-box"></div>
+    </div>
+  </div>
+
+  <footer class="footer-bar">
+    <span>Made for Kirtan lovers</span>
+  </footer>
+
+  <!-- About Modal -->
+  <div id="about-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <span id="close-about" class="close">&times;</span>
+      <h2>About Kirtan Karaoke</h2>
+      <p id="about-text">
+        <!-- You can add your info here later -->
+        This is a placeholder for information about the website.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
